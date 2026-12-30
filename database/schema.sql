@@ -191,3 +191,5 @@ ORDER BY br.borrow_date DESC,bb.detail_id DESC;
 -- Không cho trùng email và ISBN
 ALTER TABLE users ADD UNIQUE (email);
 ALTER TABLE book ADD UNIQUE (isbn);
+UPDATE users SET email = 'staff@ltn.example', password = 'staff123' WHERE user_id = 1;
+UPDATE users SET password = 'member123' WHERE user_id BETWEEN 2 AND 10;
