@@ -1,3 +1,8 @@
+
+/* ========================================
+   LTN HEADER - VERSION 1
+======================================== */
+
 .ltn-hdr {
     background: #ffffff;
     border-bottom: 1px solid #ede6dc;
@@ -102,3 +107,175 @@
     background: #faf6f0 !important;
     color: #1f1b18 !important;
 }
+
+
+/* ========================================
+   LTN HEADER - VERSION 2
+   Used by current header.php
+======================================== */
+
+.top-header {
+    width: 100%;
+    height: 60px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e8e5df;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 40px;
+    box-sizing: border-box;
+
+    position: relative;
+    z-index: 100;
+
+    font-family: Arial, sans-serif;
+}
+
+
+/* BREADCRUMB */
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    font-size: 12px;
+    color: #77716b;
+}
+
+.breadcrumb strong {
+    color: #302c28;
+    font-weight: 600;
+}
+
+.breadcrumb-arrow {
+    font-size: 20px;
+    color: #a29b92;
+}
+
+
+/* USER PROFILE */
+
+.user-profile {
+    position: relative;
+}
+
+.profile-button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    background: transparent;
+    border: none;
+
+    cursor: pointer;
+    padding: 5px 8px;
+
+    font-family: inherit;
+}
+
+.user-avatar {
+    width: 32px;
+    height: 32px;
+
+    border-radius: 50%;
+
+    background-color: #f3e9d9;
+    color: #80583c;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* USER INFORMATION */
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+}
+
+.user-name {
+    font-size: 12px;
+    font-weight: 600;
+    color: #302c28;
+}
+
+.user-position {
+    font-size: 10px;
+    color: #817a72;
+}
+
+
+/* DROPDOWN ARROW */
+
+.dropdown-arrow {
+    font-size: 16px;
+    color: #77716b;
+
+    margin-left: 8px;
+
+    transition: transform 0.2s ease;
+}
+
+.dropdown-arrow.active {
+    transform: rotate(180deg);
+}
+
+
+/* DROPDOWN MENU */
+
+.profile-dropdown {
+    position: absolute;
+
+    top: calc(100% + 10px);
+    right: 0;
+
+    width: 140px;
+
+    background-color: #ffffff;
+    border: 1px solid #e6e0d8;
+    border-radius: 12px;
+
+    padding: 8px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+
+    display: none;
+    z-index: 1050;
+}
+
+.profile-dropdown.show {
+    display: block;
+}
+
+.logout-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 12px 10px;
+
+    color: #403a34;
+    text-decoration: none;
+
+    font-size: 12px;
+    font-weight: 500;
+
+    border-radius: 8px;
+}
+
+.logout-link:hover {
+    background-color: #f8f3eb;
+    color: #8b542f;
+}
+
+

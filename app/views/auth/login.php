@@ -13,7 +13,7 @@
                 <strong>LTN</strong>
                 <span>Library Management</span>
             </div>
-            <a class="back-link" href="home/index.php">&larr;&nbsp; Back to library</a>
+            <a class="back-link" href="index.php?url=home/index"> &larr;&nbsp; Back to library</a>
         </header>
 
         <h1>Welcome back</h1>
