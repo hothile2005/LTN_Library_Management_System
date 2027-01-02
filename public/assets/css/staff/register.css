@@ -1,0 +1,152 @@
+
+/* 1. Background */
+.member-modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.15);
+    z-index: 999;
+}
+
+/* 2. Modal */
+.member-modal {
+    width: 100%;
+    max-width: 430px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    overflow: hidden;
+    animation: memberModalFadeIn 0.2s ease;
+}
+
+/* 3. Header */
+.member-modal__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 18px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.member-modal__header h1 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #333333;
+}
+
+.member-modal__close {
+    border: none;
+    background: transparent;
+    color: #777777;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* 4. Form */
+.member-form {
+    padding: 16px 18px;
+}
+
+.member-form__field {
+    margin-bottom: 12px;
+}
+
+.member-form__field label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 12px;
+    font-weight: 500;
+    color: #333333;
+}
+
+.member-form__field label span {
+    color: #d9534f;
+}
+
+.member-form__field input {
+    width: 100%;
+    height: 40px;
+    padding: 8px 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 13px;
+    box-sizing: border-box;
+}
+
+.member-form__field input:focus {
+    border-color: #d99a45;
+    box-shadow: 0 0 0 2px rgba(217, 154, 69, 0.12);
+}
+
+/* 5. Password */
+.member-form__password {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.member-form__password input {
+    padding-right: 40px;
+}
+
+#togglePassword {
+    position: absolute;
+    right: 10px;
+    border: none;
+    background: transparent;
+    color: #777777;
+    cursor: pointer;
+}
+
+#togglePassword svg {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+}
+
+/* 6. Buttons */
+.member-form__actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.member-button {
+    min-height: 38px;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.member-button--cancel {
+    background-color: #f3eee6;
+    color: #514942;
+}
+
+.member-button--cancel:hover {
+    background-color: #e9e1d6;
+}
+
+.member-button--submit {
+    background-color: #f2a33b;
+    color: #ffffff;
+}
+
+.member-button--submit:hover {
+    background-color: #df9029;
+}

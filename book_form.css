@@ -1,0 +1,145 @@
+
+/* Background */
+.edit-book-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.25);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 15px;
+}
+
+/* Modal */
+.edit-book-modal {
+    width: 100%;
+    max-width: 560px;
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Header */
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px;
+    border-bottom: 1px solid #e5e0d8;
+}
+
+.modal-header h2 {
+    font-size: 22px;
+    color: #333;
+    margin: 0;
+}
+
+.close-btn {
+    text-decoration: none;
+    color: #333;
+    font-size: 27px;
+}
+
+/* Form */
+.form-body {
+    padding: 20px 26px 10px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    font-size: 15px;
+    color: #333;
+    margin-bottom: 9px;
+}
+
+.form-group label span {
+    color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    border: 1px solid #999187;
+    border-radius: 10px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    color: #444;
+    outline: none;
+}
+
+.form-group input {
+    height: 50px;
+}
+
+.form-group textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #e9a13d;
+    box-shadow: 0 0 0 2px rgba(233, 161, 61, 0.15);
+}
+
+/* Footer */
+.form-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 15px 26px 24px;
+}
+
+.btn-cancel,
+.btn-save {
+    padding: 13px 18px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn-cancel {
+    background: #f3eee3;
+    color: #333;
+    border: none;
+}
+
+.btn-save {
+    background: #f5a623;
+    color: #333;
+    border: none;
+}
+
+.btn-save:hover {
+    background: #e89516;
+}
+
+.btn-cancel:hover {
+    background: #e8e0d2;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .edit-book-modal {
+        max-width: 100%;
+    }
+
+    .modal-header h2 {
+        font-size: 19px;
+    }
+
+    .form-body {
+        padding: 18px;
+    }
+}
